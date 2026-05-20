@@ -20,15 +20,6 @@ public class MiniInventario4Bm2Application implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-//        Categoria categoria = new Categoria();
-//        //categoria.setIdCategoria(1L);  -- es para actualizar
-//        categoria.setNombreCategoria("Linea Blanca");
-//        categoria.setDescripcionCategoria("Articulos de Linea Blanca");
-//
-//        dao.save(categoria);
-//       // IO.println(dao.findById(3L));
-//        //        IO.println(dao.findAll());
-//
 
     }
 }
